@@ -1,0 +1,224 @@
+.comment-section {
+  margin-top: 48px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 36px;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.comment-header-icon {
+  color: var(--primary);
+}
+
+.comment-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Add Comment Form */
+.add-comment-form {
+  padding: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comment-user-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.comment-form-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--primary);
+}
+
+.comment-form-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.comment-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.comment-textarea {
+  width: 100%;
+  min-height: 80px !important;
+  background-color: rgba(11, 15, 25, 0.5);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.comment-submit-btn {
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+/* Guest banner */
+.login-to-comment-banner {
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, rgba(22, 30, 49, 0.4) 0%, rgba(168, 85, 247, 0.05) 100%);
+}
+
+.login-to-comment-banner p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.banner-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Loading & Empty State */
+.comments-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 12px;
+  color: var(--text-muted);
+}
+
+.loading-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--primary);
+  border-radius: var(--radius-full);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.no-comments-prompt {
+  padding: 30px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* Comment Cards List */
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comment-card {
+  padding: 20px;
+  transition: border-color var(--transition-fast);
+  border-radius: var(--radius-md);
+  position: relative;
+  background: rgba(22, 30, 49, 0.4);
+}
+
+.comment-card:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.comment-card.own-comment {
+  border-left: 3px solid var(--primary);
+}
+
+.comment-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.comment-author-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.comment-author-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+}
+
+.comment-author-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex-wrap: wrap;
+}
+
+.author-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.author-badge.you {
+  background-color: var(--primary-glow);
+  color: var(--primary);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.author-badge.op {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.comment-timestamp {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.delete-comment-btn {
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-comment-btn:hover {
+  color: var(--danger);
+  background-color: rgba(239, 68, 68, 0.08);
+}
+
+.comment-content {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
